@@ -1,0 +1,8 @@
+# requirements.txt para ETL BI Vinilos y Temperas
+# pip install -r requirements.txt
+
+pandas
+openpyxl
+sqlalchemy
+psycopg2-binary
+numpy

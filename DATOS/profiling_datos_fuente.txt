@@ -1,0 +1,58 @@
+Fecha                              :   0.0% nulos
+Mes                                :   0.0% nulos
+Año                                :   0.0% nulos
+Maquina                            :   0.0% nulos
+Operario                           :   0.0% nulos
+Referencia                         :   0.0% nulos
+Unidades producidas cada minuto    : 100.0% nulos
+Unidad por display                 :  91.6% nulos
+Display por paca                   : 100.0% nulos
+Pacas producidas                   :  37.2% nulos
+Horas trabajadas                   :  37.1% nulos
+Turno                              :   0.0% nulos
+Horas no trabajadas                :  49.3% nulos
+Tipo de paro                       :  46.1% nulos
+Observaciones de paro              :  46.1% nulos
+Codigo de paro 1                   :  94.3% nulos
+Sub Codigo de paro 1               :  94.3% nulos
+Codigo 1 en horas                  :   0.0% nulos
+Codigo de paro 2                   :  98.9% nulos
+Codigo 2 en horas                  :   0.0% nulos
+Codigo de paro 3                   :  98.1% nulos
+Subcodigo 3                        :  99.3% nulos
+Codigo 3 en horas                  :   0.0% nulos
+Codigo de paro 4                   :  99.9% nulos
+Codigo 4 en horas                  :   0.0% nulos
+Codigo de paro 5                   :  62.4% nulos
+Subcodigo 5                        :   1.1% nulos
+Codigo 5 en horas                  :   0.0% nulos
+Área involucrada en subcodigo 5    :   3.3% nulos
+Personal involucrado               :  78.5% nulos
+Codigo de paro 6                   :  76.9% nulos
+Codigo 6 en horas                  :   0.0% nulos
+Codigo de paro 7                   :  89.7% nulos
+Codigo 7 en horas                  :   0.0% nulos
+Codigo de paro 8                   :  98.7% nulos
+Codigo 8 en horas                  :   0.0% nulos
+Codigo de paro 9                   :  96.6% nulos
+Codigo 9 en horas                  :   0.0% nulos
+Codigo de paro 10                  :  93.5% nulos
+Codigo 10 en horas                 :   0.0% nulos
+Codigo de paro 11                  :  99.7% nulos
+Codigo 11 en horas                 :   0.0% nulos
+Codigo de paro 12                  :  90.3% nulos
+Codigo 12 en horas                 :   0.0% nulos
+Codigo de paro 13                  :  99.8% nulos
+Codigo 13 en horas                 :   0.0% nulos
+Codigo de paro 14                  :  97.9% nulos
+Codigo 14 en horas                 :   0.0% nulos
+Codigo de paro 15                  :  91.4% nulos
+Codigo 15 en horas                 :   0.0% nulos
+Codigo de paro 16                  :  63.4% nulos
+Codigo 16 en horas                 :   0.0% nulos
+Codigo de paro 17                  :  46.5% nulos
+Codigo 17 en horas                 :   0.0% nulos
+Codigo de paro 18                  :  99.9% nulos
+Codigo 18 en horas                 :   0.0% nulos
+Tiempo de Paro                     :   0.0% nulos
+Observaciones                      :  96.6% nulos
